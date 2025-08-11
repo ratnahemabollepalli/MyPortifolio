@@ -1,0 +1,250 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Me{% endblock %}
+
+{% block content %}
+<section class="contact">
+    <div class="contact-header">
+        <h1>Get In <span class="highlight">Touch</span></h1>
+        <div class="underline"></div>
+        <p class="subtitle">Let's connect and discuss opportunities</p>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <!-- Personal Contact Card -->
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h3>Personal Contact</h3>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:ratnahema@gmail.com">ratnahema@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+919505629004">+91 9505629004</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Business Contact Card -->
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <h3>Business Contact</h3>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:22BQ1A6107@vvit.net">22BQ1A6107@vvit.net</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-university"></i>
+                        <span>VVIT College</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social Media Links -->
+        <div class="social-links">
+            <h3>Connect With Me</h3>
+            <div class="social-icons">
+                <a href="https://github.com/ratnahemabollepalli" target="_blank" class="social-icon">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/ratna-hema-bollepalli-28137726a" target="_blank" class="social-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://www.instagram.com/ratna_hema__/" target="_blank" class="social-icon" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Contact Page Styles */
+    .contact {
+        padding: 3rem 5% 2rem; /* Reduced padding */
+        background: var(--secondary-color);
+        min-height: auto; /* Changed from 80vh */
+    }
+
+    .contact-header {
+        text-align: center;
+        margin-bottom: 1.5rem; /* Reduced from 3rem */
+    }
+
+    .contact-header h1 {
+        font-size: 2.8rem; /* Reduced from 3.5rem */
+        margin-bottom: 0.8rem; /* Reduced from 1rem */
+    }
+
+    .underline {
+        width: 70px; /* Reduced from 80px */
+        height: 2px; /* Reduced from 3px */
+        background: var(--primary-color);
+        margin: 0 auto 0.8rem; /* Reduced from 1rem */
+        border-radius: 2px;
+        box-shadow: 0 0 6px var(--primary-color); /* Reduced glow */
+    }
+
+    .subtitle {
+        font-size: 1rem; /* Reduced from 1.2rem */
+        color: rgba(255, 255, 255, 0.7);
+        max-width: 500px; /* Reduced from 600px */
+        margin: 0 auto 1.5rem; /* Added bottom margin */
+    }
+
+    .contact-container {
+        max-width: 1000px; /* Reduced from 1200px */
+        margin: 0 auto;
+        padding: 0 1.5rem; /* Reduced from 2rem */
+    }
+
+    .contact-info {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Slightly smaller cards */
+        gap: 1.5rem; /* Reduced from 2rem */
+        margin-bottom: 2rem; /* Reduced from 3rem */
+    }
+
+    .contact-card {
+        background: var(--bg-color);
+        border-radius: 12px; /* Slightly less rounded */
+        padding: 1.5rem; /* Reduced from 2rem */
+        text-align: center;
+        transition: all 0.3s ease;
+        border: 1px solid rgba(0, 238, 255, 0.1);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Reduced shadow */
+    }
+
+    .contact-card:hover {
+        transform: translateY(-3px); /* Reduced from -5px */
+        box-shadow: 0 8px 20px rgba(0, 238, 255, 0.15); /* More subtle hover */
+    }
+
+    .contact-icon {
+        font-size: 2rem; /* Reduced from 2.5rem */
+        color: var(--primary-color);
+        margin-bottom: 0.8rem; /* Reduced from 1rem */
+    }
+
+    .contact-card h3 {
+        font-size: 1.3rem; /* Reduced from 1.5rem */
+        margin-bottom: 1rem; /* Reduced from 1.5rem */
+        color: var(--primary-color);
+    }
+
+    .contact-details {
+        text-align: left;
+    }
+
+    .contact-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 0.8rem; /* Reduced from 1rem */
+        padding: 0.6rem; /* Reduced from 0.8rem */
+        background: rgba(0, 238, 255, 0.05);
+        border-radius: 6px; /* Reduced from 8px */
+        transition: all 0.2s ease; /* Faster transition */
+    }
+
+    .contact-item:hover {
+        background: rgba(0, 238, 255, 0.1);
+        transform: translateX(3px); /* Reduced from 5px */
+    }
+
+    .contact-item i {
+        font-size: 1rem; /* Reduced from 1.2rem */
+        color: var(--primary-color);
+        margin-right: 0.8rem; /* Reduced from 1rem */
+        width: 20px; /* Reduced from 25px */
+        text-align: center;
+    }
+
+    .contact-item a {
+        color: var(--text-color);
+        text-decoration: none;
+        transition: all 0.2s ease; /* Faster transition */
+        font-size: 0.9rem; /* Added font size */
+    }
+
+    .contact-item a:hover {
+        color: var(--primary-color);
+        text-shadow: 0 0 8px rgba(0, 238, 255, 0.2); /* Reduced glow */
+    }
+
+    .social-links {
+        text-align: center;
+        margin-top: 2rem; /* Reduced from 3rem */
+    }
+
+    .social-links h3 {
+        font-size: 1.3rem; /* Reduced from 1.5rem */
+        margin-bottom: 1rem; /* Reduced from 1.5rem */
+        color: var(--primary-color);
+    }
+
+    .social-icons {
+        display: flex;
+        justify-content: center;
+        gap: 1.2rem; /* Reduced from 1.5rem */
+    }
+
+    .social-icon {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 45px; /* Reduced from 50px */
+        height: 45px; /* Reduced from 50px */
+        background: var(--bg-color);
+        border-radius: 50%;
+        font-size: 1.3rem; /* Reduced from 1.5rem */
+        color: var(--primary-color);
+        transition: all 0.2s ease; /* Faster transition */
+        border: 1.5px solid var(--primary-color); /* Reduced from 2px */
+    }
+
+    .social-icon:hover {
+        background: var(--primary-color);
+        color: var(--secondary-color);
+        transform: translateY(-3px); /* Reduced from -5px */
+        box-shadow: 0 0 12px var(--primary-color); /* Reduced glow */
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .contact {
+            padding: 2.5rem 5% 1.5rem;
+        }
+
+        .contact-header h1 {
+            font-size: 2.3rem;
+        }
+
+        .contact-info {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (max-width: 450px) {
+        .contact-header h1 {
+            font-size: 2rem;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+        }
+
+        .contact-card {
+            padding: 1.2rem;
+        }
+    }
+</style>
+{% endblock %}

@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <div class="text-content">
+            <h4>Hello World, It's Me</h4>
+            <h3>Ratna Hema Bollepalli</h3>
+            <h4>And I'm a <span class="highlight">Machine Learning Student</span></h4>
+            <p>
+                I am a passionate engineering student with a strong foundation in Python, Machine Learning, and Web Development.
+                I enjoy solving real-world problems using technology and aim to build impactful, innovative solutions while continuously learning and growing.
+            </p>
+
+            <div class="social-icons">
+                <a href="https://github.com/ratnahemabollepalli" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/ratna-hema-bollepalli-28137726a" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://drive.google.com/file/d/1dVNhPcRD7fYIQeIMSS4dkIjKfjpN_MAN/view" target="_blank" title="Video Resume"><i class="fas fa-video"></i></a>
+            </div>
+
+            <a href="https://drive.google.com/file/d/1yweZQHWlHJLPGdIYeZuteJwvxvvsetrW/view?usp=drive_link" target="_blank" class="cta-btn">Download CV</a>
+        </div>
+
+        <div class="image-content">
+            <img src="{{ url_for('static', filename='images/profile.jpg') }}" alt="Ratna Hema Bollepalli">
+        </div>
+    </div>
+</section>
+{% endblock %}
